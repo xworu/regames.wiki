@@ -1,1 +1,1 @@
-Welcome to the regames wiki!
+[Структура проекта ReGames]().
