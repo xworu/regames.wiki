@@ -1,6 +1,7 @@
 ![image](https://github.com/xworu/regames/assets/124811133/17af8eb8-33a8-442a-b1f4-86757fdf8710)
 
 В папке node-modules хранятся все npm-пакеты проекта.
+
 Папка Snake1 содержит весь код игры "Змейка".
 
 ![image](https://github.com/xworu/regames/assets/124811133/cca01e66-76b5-4b99-962f-6823aff2ada2)
